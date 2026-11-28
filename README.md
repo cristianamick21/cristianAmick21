@@ -1,0 +1,37 @@
+<!-- BANNER PRINCIPAL -->
+<p align="center">
+  <img src="./banner.png" alt="Banner de Cristian Amick" width="100%" />
+</p>
+
+### 👋 ¡Hola! Soy Cristian Amick
+
+Estudiante de **Administración de Sistemas Informáticos en Red (ASIR)** 💻. Me apasiona entender cómo funciona la infraestructura por debajo, configurar redes desde cero, administrar servidores y automatizar tareas.
+
+- 🔭 **Actualmente trabajando y aprendiendo:** Administración de sistemas Linux y Windows Server, arquitectura de redes (Cisco / Packet Tracer), virtualización (VirtualBox / VMware) y desarrollo web básico (HTML5 / CSS).
+- 🌱 **Próximos objetivos:** Profundizar en contenedores (Docker), ciberseguridad y despliegue en la nube (Cloud).
+- 💡 **Filosofía:** Construyendo y rompiendo laboratorios virtuales para aprender cada día.
+
+---
+
+### 🛠️ Tecnologías y Herramientas
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Windows%20Server-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows Server" />
+  <img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco" />
+  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" alt="VirtualBox" />
+  <img src="https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white" alt="VMware" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
+
+---
+
+### 📊 Estadísticas de GitHub
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=cristianamick21&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas de GitHub" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cristianamick21&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados" />
+</p>
