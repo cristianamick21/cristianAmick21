@@ -1,6 +1,6 @@
 <!-- BANNER PRINCIPAL -->
 <p align="center">
-  <img src="./banner.png" alt="Banner de Cristian Amick" width="100%" />
+  <img src="./banner.jpg" alt="Banner de Cristian Amick" width="100%" />
 </p>
 
 ### 👋 ¡Hola! Soy Cristian Amick
