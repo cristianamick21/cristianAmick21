@@ -3,8 +3,10 @@
   <img src="./banner.jpg" alt="Banner de Cristian Amick" width="100%" />
 </p>
 
-### 👋 ¡Hola! Soy Cristian Amick
-
+### 👋 ¡Hola! bienvenido a mi githup!
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Hola%2C+soy+Cristian+Amick+L%C3%B3pez;Desarrollador+%7C+Entusiasta+Tech" alt="Typing SVG" />
+</div>
 Estudiante de **Administración de Sistemas Informáticos en Red (ASIR)** 💻. Me apasiona entender cómo funciona la infraestructura por debajo, configurar redes desde cero, administrar servidores y automatizar tareas.
 
 - 🔭 **Actualmente trabajando y aprendiendo:** Administración de sistemas Linux y Windows Server, arquitectura de redes (Cisco / Packet Tracer), virtualización (VirtualBox / VMware) y desarrollo web básico (HTML5 / CSS).
