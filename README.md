@@ -28,8 +28,22 @@ Estudiante de **Administración de Sistemas Informáticos en Red (ASIR)** 💻. 
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
+<!-- 1. BANNER CON EFECTO TERMINAL / HACKER -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,100:00ff41&height=200&section=header&text=Cristian%20Amick%20L%C3%B3pez&fontSize=40&fontAlignY=38&animation=fadeIn&fontColor=ffffff&desc=Estudiante%20de%20ASIR%20%7C%20SysAdmin%20%26%20Redes&descAlignY=60&descSize=18" width="100%" />
+</div>
+
+<!-- 2. TEXTO ANIMADO TIPO CONSOLA -->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=root%40cristian-asir%3A~%23+.%2Finit_profile.sh;Administraci%C3%B3n+de+Sistemas+Linux+%26+Windows+Server;Redes%2C+Virtualizaci%C3%B3n%2C+Docker+y+Ciberseguridad;Automatizando+tareas+con+Bash+y+Python..." alt="Terminal Typing" />
+</div>
 
 ---
+
+### 🖥️ Simulación de Terminal (`neofetch`)
+A los reclutadores y compañeros de sistemas les encanta ver la información estructurada como un comando de Linux:
+
+
 
 ### 📊 Estadísticas de GitHub
 
