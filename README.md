@@ -3,7 +3,7 @@
   <img src="./banner.jpg" alt="Banner de Cristian Amick" width="100%" />
 </p>
 
-### 👋 ¡Hola! bienvenido a mi githup!
+### 👋 ¡Hola! bienvenido a mi github!
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Hola%2C+soy+Cristian+Amick+L%C3%B3pez;Desarrollador+%7C+Entusiasta+Tech" alt="Typing SVG" />
 </div>
