@@ -29,8 +29,9 @@ Estudiante de **Administración de Sistemas Informáticos en Red (ASIR)** 💻. 
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 <!-- 1. BANNER CON EFECTO TERMINAL / HACKER -->
+<!-- ILUSTRACIÓN ANIMADA TERMINAL / SYSADMIN -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,100:00ff41&height=200&section=header&text=Cristian%20Amick%20L%C3%B3pez&fontSize=40&fontAlignY=38&animation=fadeIn&fontColor=ffffff&desc=Estudiante%20de%20ASIR%20%7C%20SysAdmin%20%26%20Redes&descAlignY=60&descSize=18" width="100%" />
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Animación de red y contribuciones" width="100%" />
 </div>
 
 <!-- 2. TEXTO ANIMADO TIPO CONSOLA -->
